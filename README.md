@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/ssn-chennai-resume-template?ref=github)
 
-![SSN Chennai Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2595e-7f77-7036-981f-538a94b6ed92/1796801347656.webp)
+![SSN Chennai Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2595e-7f77-7036-981f-538a94b6ed92/1796801347656.webp)
 
 [Download the sample PDF](ssn-chennai-resume-template.pdf)
 
